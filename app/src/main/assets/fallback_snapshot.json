@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "exitbell-bundled-fallback",
+  "capturedAt": "2026-12-10T15:52:54.056Z",
+  "attribution": "Data by CoinGecko API",
+  "source": "CoinGecko API (https://api.coingecko.com/api/v3)",
+  "sourceEndpoints": [
+    "/onchain/networks/solana/trending_pools?include=base_token,dex",
+    "/onchain/networks/solana/new_pools?include=base_token,dex"
+  ],
+  "provenanceNote": "Real CoinGecko onchain capture already on disk in this workspace (2026-12-10). Keyless onchain re-capture on 2026-12-11 mostly returned HTTP 401, so pool fields were NOT silently refreshed or mixed with newer prices. Recapture through the entrant's own proxy/key before final submission if possible; until then the app must show capturedAt and label this OFFLINE SNAPSHOT.",
+  "displayRule": "Always show: Offline snapshot - Data by CoinGecko API - captured 2026-12-10T15:52:54.056Z. Never present as live.",
+  "tokens": [
+    {
+      "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "poolName": "TWO / SOL",
+      "symbolHint": "TWO",
+      "poolAddress": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "dexId": "pumpswap",
+      "priceUsd": "0.00182501521414699738955809064037960950810745565825857138267850764",
+      "quotePriceUsd": "59.338492214381649960282318337159943207609295409",
+      "reserveInUsd": "106717.7407",
+      "volumeUsdH24": "4228966.6515725",
+      "volumeUsdH1": "257194.523599613",
+      "priceChangeH24Pct": "919.348",
+      "transactionsH24": {
+        "buys": 40780,
+        "sells": 34075,
+        "buyers": 10160,
+        "sellers": 9019,
+        "unique_traders": 12917
+      },
+      "poolCreatedAt": "2026-12-09T12:10:13Z",
+      "fdvUsd": "1748348.04857992",
+      "marketCapUsd": "1748349.7089866"
+    },
+    {
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "poolName": "CLAUDIA / SOL",
+      "symbolHint": "CLAUDIA",
+      "poolAddress": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "dexId": "pumpswap",
+      "priceUsd": "0.012263468840136807929464146716541103855137033766399757266148644",
+      "quotePriceUsd": "59.339480422902879066977400794367189845322827336",
+      "reserveInUsd": "513562.8276",
+      "volumeUsdH24": "1198472.73952204",
+      "volumeUsdH1": "44939.0075784353",
+      "priceChangeH24Pct": "-13.461",
+      "transactionsH24": {
+        "buys": 4955,
+        "sells": 5191,
+        "buyers": 1456,
+        "sellers": 1824,
+        "unique_traders": 2537
+      },
+      "poolCreatedAt": "2026-10-07T01:44:30Z",
+      "fdvUsd": "11595857.7515115",
+      "marketCapUsd": "11595857.765189"
+    },
+    {
+      "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "poolName": "PINO / SOL",
+      "symbolHint": "PINO",
+      "poolAddress": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
+      "dexId": "pumpswap",
+      "priceUsd": "0.00156418791833220207768192014892828900609791343374473429849670171",
+      "quotePriceUsd": "59.379369110144447564429183825259452597811860341",
+      "reserveInUsd": "95820.5852",
+      "volumeUsdH24": "529191.25294659",
+      "volumeUsdH1": "10290.6621587086",
+      "priceChangeH24Pct": "73.847",
+      "transactionsH24": {
+        "buys": 3084,
+        "sells": 2980,
+        "buyers": 1113,
+        "sellers": 1062,
+        "unique_traders": 1459
+      },
+      "poolCreatedAt": "2026-09-29T20:03:28Z",
+      "fdvUsd": "1445324.02368431",
+      "marketCapUsd": null
+    },
+    {
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "poolName": "STONK / SOL",
+      "symbolHint": "STONK",
+      "poolAddress": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+      "dexId": "orca",
+      "priceUsd": "0.060095993739927077130025348883687942616537692",
+      "quotePriceUsd": "59.354080122756996999775950487",
+      "reserveInUsd": "962010.717",
+      "volumeUsdH24": "1385867.72631317",
+      "volumeUsdH1": "176530.764043786",
+      "priceChangeH24Pct": "-3.213",
+      "transactionsH24": {
+        "buys": 3223,
+        "sells": 3688,
+        "buyers": 1328,
+        "sellers": 1535,
+        "unique_traders": 1790
+      },
+      "poolCreatedAt": "2026-08-05T03:58:13Z",
+      "fdvUsd": "45568192.5428825",
+      "marketCapUsd": "45569398.5956328"
+    },
+    {
+      "mint": "6pqtUXwsb8D2HrsQVost7SSFhueJb5KFFkJ5zmCzpump",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "poolName": "SquirrelGate / SOL",
+      "symbolHint": "SquirrelGate",
+      "poolAddress": "SdEp9S7DK1rASTcNpjoZ1SieHGQH9HwBBv51dfa55dT",
+      "dexId": "pump-fun",
+      "priceUsd": "0.00000224995114910976794168092202262716086751267835920427110554451784",
+      "quotePriceUsd": "59.301322318669444610483858649551952021825239382",
+      "reserveInUsd": "1781.41741346424",
+      "volumeUsdH24": "58.8845119574",
+      "volumeUsdH1": "58.8845119574",
+      "priceChangeH24Pct": "0",
+      "transactionsH24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "poolCreatedAt": "2026-12-10T15:52:23Z",
+      "fdvUsd": "2006.548981",
+      "marketCapUsd": null
+    },
+    {
+      "mint": "GfosKe4jaK3fU5ShcXETwkKHFoZJKQACHYHLhehqpump",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "poolName": "HANS / SOL",
+      "symbolHint": "HANS",
+      "poolAddress": "55VhAEbmhpPMYnwYg6XYRo6FMrdUcEZxHfm7CQzBG6Ac",
+      "dexId": "pump-fun",
+      "priceUsd": "0.00000129920735435595217892371090209977494458006763974445251721880408",
+      "quotePriceUsd": "59.319405138157558316329230661577791228759725793",
+      "reserveInUsd": "1036.2816385377",
+      "volumeUsdH24": "34.3356858243",
+      "volumeUsdH1": "34.3356858243",
+      "priceChangeH24Pct": "-23.171",
+      "transactionsH24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "poolCreatedAt": "2026-12-10T15:52:12Z",
+      "fdvUsd": "3382.0798",
+      "marketCapUsd": null
+    }
+  ]
+}

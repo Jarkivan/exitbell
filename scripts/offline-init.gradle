@@ -1,0 +1,12 @@
+// VM-only: JVM TCP is blocked (other_tcp), so deps are pre-fetched over
+// HTTPS by scripts/fetch_deps.py into a local file Maven repo, put FIRST.
+// Template settings.gradle.kts stays pristine (standard google/mavenCentral
+// for judges/CI). Do not ship this init script as the build default.
+def localRepo = new File(System.getenv('HOME'), 'workspace/superteam/android-toolchain/maven-local')
+beforeSettings { settings ->
+    settings.pluginManagement.repositories { maven { url = localRepo.toURI() } }
+    settings.dependencyResolutionManagement.repositories { maven { url = localRepo.toURI() } }
+}
+allprojects {
+    buildscript.repositories { maven { url = localRepo.toURI() } }
+}
